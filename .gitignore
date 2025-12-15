@@ -1,0 +1,32 @@
+# Personal data - DO NOT COMMIT
+docs/
+statement_*.pdf
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.Python
+venv/
+.venv/
+*.egg-info/
+
+# Data artifacts
+data/chroma/
+data/llm_usage.jsonl
+data/eval_*.json
+
+# Claude Code
+.claude/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+
+# OS
+.DS_Store
+
+# Environment secrets - NEVER COMMIT
+.env
+.env.local
